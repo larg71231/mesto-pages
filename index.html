@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Mesto</title>
-    <script type="module" crossorigin src="./assets/index-DxSb81XD.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-SPITpJpU.css">
+    <script type="module" crossorigin src="./assets/index-Dzwkq3qb.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CbiB8YSz.css">
   </head>
   <body class="page">
     <div class="page__content">
@@ -15,7 +15,6 @@
           alt="Место. Россия"
           class="logo header__logo"
         />
-        <button type="button" class="header__sign-out" hidden>Выйти из редактора</button>
       </header>
       <main class="content">
         <section class="profile page__section" hidden>
@@ -38,32 +37,6 @@
       <footer class="footer page__section">
         <p class="footer__copyright">© 2025 Mesto Russia</p>
       </footer>
-
-      <div class="popup popup_type_access" role="dialog" aria-modal="true" aria-labelledby="access-title">
-        <div class="popup__content">
-          <button type="button" class="popup__close" aria-label="Закрыть"></button>
-          <h3 class="popup__title" id="access-title">Доступ к изменениям</h3>
-          <p class="popup__notice">Изменять профиль и карточки может владелец. Введи отдельный код редактора.</p>
-          <form class="popup__form" name="editor" autocomplete="off" novalidate>
-            <label class="popup__label">
-              <input
-                type="password"
-                id="editor-code"
-                class="popup__input"
-                placeholder="Код редактора"
-                aria-label="Код редактора"
-                aria-describedby="editor-code-error"
-                autocomplete="off"
-                maxlength="128"
-                required
-              />
-              <span class="popup__error" id="editor-code-error"></span>
-            </label>
-            <span class="popup__request-error" role="alert"></span>
-            <button type="submit" class="button popup__button popup__button_disabled" disabled>Продолжить</button>
-          </form>
-        </div>
-      </div>
 
       <div class="popup popup_type_edit" role="dialog" aria-modal="true" aria-labelledby="edit-title">
         <div class="popup__content">
